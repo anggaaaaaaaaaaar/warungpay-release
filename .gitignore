@@ -1,0 +1,16 @@
+# Keys and credentials never go into Git
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+local.properties
+
+# Build output
+build/
+.gradle/
+node_modules/
+dist/
+__pycache__/
