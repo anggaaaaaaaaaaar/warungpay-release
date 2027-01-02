@@ -1,0 +1,11 @@
+{
+  "packageName": "id.warungpay.app",
+  "versionName": "0.2.1",
+  "versionCode": 20199,
+  "minSdk": 26,
+  "targetSdk": 36,
+  "sizeBytes": 2124364,
+  "sha256": "99d3c3e8f65f0bc31cc878daba724908c59e3ac864455b160e56ae10dae54f5b",
+  "signingCertSha256": "926b4a91ec20c3c9d42625aac0f1b739ea90df667ee804a2cda6f251423cb21d",
+  "url": "https://github.com/anggaaaaaaaaaaar/warungpay-release/releases/download/app-v0.2.1/warungpay-0.2.1.apk"
+}
